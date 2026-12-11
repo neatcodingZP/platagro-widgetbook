@@ -15,3 +15,13 @@ The migration retains five existing glyphs absent from the UI Kit:
 - `calendar-today-outlined` and `route-outlined` were exported from Flutter SDK 3.47.9's MaterialIcons-Regular.otf using the glyph mappings in material_ui 1.1.1. The export converts glyph outlines to a 24 × 24 SVG viewport. Font SHA-256: `d9865b671a09d683d13a863089d8825e0f61a37696ce5d7d448bc8023aa62453`. [License supplied with the font](LICENSE-MATERIAL-ICONS.txt)
 
 The `-active.svg` files use the corresponding base icon geometry with the stroke width changed from 2 to 2.4.
+
+## Buyer Dashboard
+
+The Buyer Dashboard in Figma Make imports `MessageSquare`, `PackageCheck`, and `Gavel` from `lucide-react` 0.487.0. `message-square.svg` and `gavel.svg` come from the matching [Lucide 0.487.0 release](https://github.com/lucide-icons/lucide/tree/0.487.0/icons). The dashboard uses the existing Mobile UI Kit export for `package-check.svg`. [Lucide and Feather notices](LICENSE-LUCIDE-FEATHER.txt)
+
+## Buyer Requests
+
+The Buyer Requests Figma Make page imports `Filter` from `lucide-react` 0.487.0, where it is an alias of `Funnel`. `filter.svg` uses the original path from `package/dist/esm/icons/funnel.js` in the [published Lucide React package](https://registry.npmjs.org/lucide-react/-/lucide-react-0.487.0.tgz). [Lucide and Feather notices](LICENSE-LUCIDE-FEATHER.txt)
+
+The Buyer Requests page and its New Request flow use `Plus`, `Download`, and `ClipboardCheck` from the same release. Their repository SVGs use the geometry from `package/dist/esm/icons/plus.js`, `download.js`, and `clipboard-check.js`.
