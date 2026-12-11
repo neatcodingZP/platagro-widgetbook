@@ -25,3 +25,7 @@ The Buyer Dashboard in Figma Make imports `MessageSquare`, `PackageCheck`, and `
 The Buyer Requests Figma Make page imports `Filter` from `lucide-react` 0.487.0, where it is an alias of `Funnel`. `filter.svg` uses the original path from `package/dist/esm/icons/funnel.js` in the [published Lucide React package](https://registry.npmjs.org/lucide-react/-/lucide-react-0.487.0.tgz). [Lucide and Feather notices](LICENSE-LUCIDE-FEATHER.txt)
 
 The Buyer Requests page and its New Request flow use `Plus`, `Download`, and `ClipboardCheck` from the same release. Their repository SVGs use the geometry from `package/dist/esm/icons/plus.js`, `download.js`, and `clipboard-check.js`.
+
+## Buyer Marketplace
+
+The favorites controls use [Heart from Lucide 0.487.0](https://github.com/lucide-icons/lucide/blob/0.487.0/icons/heart.svg). [Lucide and Feather notices](LICENSE-LUCIDE-FEATHER.txt)
