@@ -20,6 +20,14 @@ The `-active.svg` files use the corresponding base icon geometry with the stroke
 
 The Buyer Dashboard in Figma Make imports `MessageSquare`, `PackageCheck`, and `Gavel` from `lucide-react` 0.487.0. `message-square.svg` and `gavel.svg` come from the matching [Lucide 0.487.0 release](https://github.com/lucide-icons/lucide/tree/0.487.0/icons). The dashboard uses the existing Mobile UI Kit export for `package-check.svg`. [Lucide and Feather notices](LICENSE-LUCIDE-FEATHER.txt)
 
+The Producer Dashboard in Figma Make imports `FileCheck`, `Store`, and `MessagesSquare` from `lucide-react`. The corresponding SVGs come from [Lucide 0.487.0](https://github.com/lucide-icons/lucide/tree/0.487.0/icons). [Lucide and Feather notices](LICENSE-LUCIDE-FEATHER.txt)
+
+The Producer Products sort-and-filter control uses `SlidersHorizontal` from the same [Lucide release](https://github.com/lucide-icons/lucide/blob/0.487.0/icons/sliders-horizontal.svg). [Lucide and Feather notices](LICENSE-LUCIDE-FEATHER.txt)
+
+The Producer Products action sheet uses `Edit3`, an alias of `PenLine` in the Figma Make prototype. `pen-line.svg` uses the geometry from [Lucide React 0.487.0](https://cdn.jsdelivr.net/npm/lucide-react@0.487.0/dist/esm/icons/pen-line.js). [Lucide and Feather notices](LICENSE-LUCIDE-FEATHER.txt)
+
+File Input uses the existing UI Kit `upload.svg` and `file-text.svg` exports. The `circle-alert.svg` and `trash-2.svg` paths come from [Lucide React 0.487.0](https://registry.npmjs.org/lucide-react/-/lucide-react-0.487.0.tgz). [Lucide and Feather notices](LICENSE-LUCIDE-FEATHER.txt)
+
 ## Buyer Requests
 
 The Buyer Requests Figma Make page imports `Filter` from `lucide-react` 0.487.0, where it is an alias of `Funnel`. `filter.svg` uses the original path from `package/dist/esm/icons/funnel.js` in the [published Lucide React package](https://registry.npmjs.org/lucide-react/-/lucide-react-0.487.0.tgz). [Lucide and Feather notices](LICENSE-LUCIDE-FEATHER.txt)
